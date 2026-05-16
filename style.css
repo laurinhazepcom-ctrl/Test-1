@@ -1,0 +1,140 @@
+body {
+  margin: 0;
+  padding: 20px;
+  background: black;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: cyan;
+  text-shadow:
+    0 0 5px cyan,
+    0 0 10px cyan,
+    0 0 20px cyan;
+}
+
+#table {
+  display: grid;
+  grid-template-columns: repeat(18, 70px);
+  gap: 10px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.element {
+  width: 70px;
+  height: 70px;
+  border: 2px solid white;
+  border-radius: 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.element:hover {
+  transform: scale(1.1);
+}
+
+.number {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  font-size: 10px;
+}
+
+.symbol {
+  font-size: 24px;
+  margin-top: 18px;
+  font-weight: bold;
+}
+
+.name {
+  font-size: 10px;
+}
+
+/* Cores Neon */
+
+.nonmetal {
+  color: #00eaff;
+  border-color: #00eaff;
+  box-shadow:
+    0 0 5px #00eaff,
+    0 0 15px #00eaff;
+}
+
+.noble-gas {
+  color: #ff00ff;
+  border-color: #ff00ff;
+  box-shadow:
+    0 0 5px ##ff00ff,
+    0 0 15px #ff00ff;
+}
+
+.alkali-metal {
+  color: #ff3c00;
+  border-color: #ff3c00;
+  box-shadow:
+    0 0 5px #ff3c00,
+    0 0 15px #ff3c00;
+}
+
+.alkaline-earth {
+  color: #ffee00;
+  border-color: #ffee00;
+  box-shadow:
+    0 0 5px #ffee00,
+    0 0 15px #ffee00;
+}
+
+.transition-metal {
+  color: #00ff88;
+  border-color: #00ff88;
+  box-shadow:
+    0 0 5px #00ff88,
+    0 0 15px #00ff88;
+}
+
+.metalloid {
+  color: #9d00ff;
+  border-color: #9d00ff;
+  box-shadow:
+    0 0 5px #9d00ff,
+    0 0 15px #9d00ff;
+}
+
+/ Modal /
+
+#modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.modal-content {
+  width: 700px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #111;
+  padding: 30px;
+  border-radius: 20px;
+  border: 2px solid cyan;
+  box-shadow:
+    0 0 20px cyan;
+}
+
+#close {
+  float: right;
+  font-size: 30px;
+  cursor: pointer;
+}
